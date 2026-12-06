@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+chroma_data/
+uploads/
+*.db
+*.pptx
+.vscode/
+.antigravity/
+scratch/
+.resolio-backups/
